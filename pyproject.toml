@@ -1,0 +1,12 @@
+[project]
+name = "pdf-mcp-server"
+version = "0.1.0"
+description = "MCP server for intelligent PDF reading and retrieval from Obsidian vault"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "pymupdf>=1.24.0",
+]
+
+[project.scripts]
+pdf-mcp-server = "src.server:main"
